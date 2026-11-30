@@ -10,8 +10,8 @@
 
 ## Toolchain quirks (hard-earned)
 
-- Formatter/linter come from `@gv-tech/oxc-config` (`oxfmt.config.ts`, `oxlint.config.ts`). Its local `OxlintConfig`/`OxfmtConfig` types diverge from `oxlint`/`oxfmt` `defineConfig` types, so both config files need the existing `as unknown as` casts. Removing them breaks `tsc` and `next build`.
-- `ignorePatterns` from the extended preset do **not** propagate to oxlint. Any new vendored/ignored file needs an explicit entry in the local `oxlint.config.ts` `ignorePatterns`.
+- Formatter/linter come from `@gv-tech/oxc-config` (`oxfmt.config.ts`, `oxlint.config.ts`). Presets are consumed via `configure('next', {...})` passed straight to `defineConfig` — **do not wrap presets in `extends`**, because oxlint drops `env`, `ignorePatterns`, and `settings` from extended objects. The preset types now match upstream, so no `as unknown as` casts are needed.
+- `ignorePatterns` passed to `configure` are unioned with the preset's ignores. Any new vendored/ignored file not covered by the preset still needs an explicit entry in the local `oxlint.config.ts` `ignorePatterns`.
 - `@/*` maps to repo root (`./*`), not `./src/*`. `tsconfig` remaps `@sanity/image-url` to its declaration file — respect that instead of "fixing" the import. Do not path-map `@gv-tech/ui-web` or `@gv-tech/ui-core` onto `node_modules/**/src`. That pulls package source into `tsc`. Use their published `dist` types.
 
 ## Architecture
