@@ -31,6 +31,7 @@ import React from 'react';
 import type { FieldErrors } from 'react-hook-form';
 import { useForm } from 'react-hook-form';
 
+import { SUPPORT_EMAIL } from '@/lib/constants';
 import { useIsMounted } from '@/lib/hooks';
 import {
   trackInquiryFailed,
@@ -360,9 +361,7 @@ export function TripInquiryForm() {
               {state.errors && (
                 <Alert variant="destructive" className="mt-4 text-left">
                   <AlertTitle>Submission failed</AlertTitle>
-                  <AlertDescription>
-                    Something went wrong. Please try again, or email lindsay@gv-travel.com.
-                  </AlertDescription>
+                  <AlertDescription>Something went wrong. Please try again, or email {SUPPORT_EMAIL}.</AlertDescription>
                 </Alert>
               )}
             </div>

@@ -15,6 +15,7 @@ import {
 } from '@gv-tech/ui-web';
 import Link from 'next/link';
 
+import { SUPPORT_EMAIL } from '@/lib/constants';
 import { trackCtaClick, trackEmailClick, trackNavigationClick } from '@/lib/openpanel';
 
 import { Logo } from './Logo';
@@ -107,10 +108,7 @@ export function Footer() {
                           variant="link"
                           className="h-auto p-0 text-sm hover:text-[var(--color-accent-magic)]"
                         >
-                          <a
-                            href="mailto:lindsay@gv-travel.com"
-                            onClick={() => trackEmailClick('footer', 'lindsay@gv-travel.com')}
-                          >
+                          <a href={`mailto:${SUPPORT_EMAIL}`} onClick={() => trackEmailClick('footer', SUPPORT_EMAIL)}>
                             Email Lindsay
                           </a>
                         </Button>
@@ -119,7 +117,7 @@ export function Footer() {
                         side="top"
                         className="border border-[var(--color-primary-teal)]/10 bg-[var(--color-background)] text-xs text-[var(--color-text-main)] shadow-lg"
                       >
-                        lindsay@gv-travel.com
+                        {SUPPORT_EMAIL}
                       </TooltipContent>
                     </Tooltip>
                   </TooltipProvider>

@@ -41,8 +41,10 @@ export function trackThemeToggle(theme: string): void {
   trackEvent('theme_toggled', { theme });
 }
 
+import { SUPPORT_EMAIL } from './constants';
+
 /** Track email mailto clicks. */
-export function trackEmailClick(location: string, emailTarget = 'lindsay@gv-travel.com'): void {
+export function trackEmailClick(location: string, emailTarget = SUPPORT_EMAIL): void {
   trackEvent('email_link_clicked', {
     location,
     email_target: emailTarget,
