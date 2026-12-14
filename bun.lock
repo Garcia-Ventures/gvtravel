@@ -9,7 +9,7 @@
         "@gv-tech/design-tokens": "^2.31.1",
         "@gv-tech/ui-core": "^2.31.1",
         "@gv-tech/ui-web": "^2.31.1",
-        "@openpanel/nextjs": "^1.5.4",
+        "@openpanel/nextjs": "^1.6.0",
         "@portabletext/react": "^8.0.2",
         "@sanity/client": "^8.18.0",
         "@sanity/icons": "^5.4.0",
@@ -587,11 +587,11 @@
 
     "@oclif/plugin-not-found": ["@oclif/plugin-not-found@3.3.0", "", { "dependencies": { "@inquirer/prompts": "^7.10.1", "@oclif/core": "^4.13.3", "ansis": "^3.17.0", "fast-levenshtein": "^3.0.0" } }, "sha512-GbdWJOmmBO3xmrVjDXeWG7tXl4vzeGZ+af9ztCfAmhOPEkd/+eeAAadzQPeZoygedqCvsdux3QLq9/MAxusPKg=="],
 
-    "@openpanel/nextjs": ["@openpanel/nextjs@1.5.4", "", { "dependencies": { "@openpanel/web": "1.4.4" }, "peerDependencies": { "next": "^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0", "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0", "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-lapjb8H5hoHrPF6gAUIOwAFFKrj5l7Wi4OVuzYod3vEoIHwGB+vrj8UB3vMiqZYn9fVIpFoPsYBDnBkjnBANhA=="],
+    "@openpanel/nextjs": ["@openpanel/nextjs@1.6.0", "", { "dependencies": { "@openpanel/web": "1.5.0" }, "peerDependencies": { "next": "^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0", "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0", "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-hDB6Ab5fMyHYDguYXsimBW0w1s2FiZ4jRRXPriuXMbV3tlvYQcKj52V/8dRqIIgfNHifMFXaVDEO3iwQcx3KFA=="],
 
-    "@openpanel/sdk": ["@openpanel/sdk@1.3.4", "", {}, "sha512-Qy/hW4Xgkf+xzIqGzaGV9Sy6lBiXseJ2I5aNV2BGGDgF48iWM21nv+xuIRuOLIHlaaMZSv2jAZv0deiW0vnR4g=="],
+    "@openpanel/sdk": ["@openpanel/sdk@1.4.0", "", {}, "sha512-rVMz59gPhnPjBFY+l3AS5PmmqScK4WVF72z/ph83i83d0icrDbPCOV0a7P10y/fJG28yeOFcirVZJ3Sw5Nc0Mg=="],
 
-    "@openpanel/web": ["@openpanel/web@1.4.4", "", { "dependencies": { "@openpanel/sdk": "1.3.4", "@rrweb/types": "2.0.0-alpha.20", "rrweb": "2.0.0-alpha.20" } }, "sha512-wMjOaOpv8tggmYBF7HpkzxFPo3Aqr+vda0ZKBIoyW8kY9rN0o0SygkWR9XX46XETdA8aX8nR/TwE6CEyvPsJ3g=="],
+    "@openpanel/web": ["@openpanel/web@1.5.0", "", { "dependencies": { "@openpanel/sdk": "1.4.0", "@rrweb/types": "2.0.0-alpha.20", "rrweb": "2.0.0-alpha.20" } }, "sha512-S8wSHCTpVso5aeSiMjVXxjaTdSawI+7LVFEUo7D+uGW5PEgIpZFZlAePnCVeUjRGVFfLQE66b2ZD9s7U/mF1pQ=="],
 
     "@oxc-parser/binding-android-arm-eabi": ["@oxc-parser/binding-android-arm-eabi@0.157.0", "", { "os": "android", "cpu": "arm" }, "sha512-zFtSEal1K/17LATxVs0VcT/Itt+fxUQ9Ni8HtG+pPcEqy/TenRO74XffkY2dBiy3Pd+w0FuebwCZ6PJx1z7scQ=="],
 

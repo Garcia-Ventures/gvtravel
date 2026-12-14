@@ -19,7 +19,7 @@
     "@gv-tech/design-tokens": "^2.31.1",
     "@gv-tech/ui-core": "^2.31.1",
     "@gv-tech/ui-web": "^2.31.1",
-    "@openpanel/nextjs": "^1.5.4",
+    "@openpanel/nextjs": "^1.6.0",
     "@portabletext/react": "^8.0.2",
     "@sanity/client": "^8.18.0",
     "@sanity/icons": "^5.4.0",
